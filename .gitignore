@@ -1,0 +1,23 @@
+# Maven build output — regenerates every time you build, never needs to be in git
+target/
+
+# IntelliJ project files — machine-specific, not meant to be shared
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Compiled class files (belt-and-suspenders, target/ already covers this)
+*.class
+
+# Application secrets / local overrides — see note below
+# application-local.properties
+# application-secrets.properties
+
