@@ -1,0 +1,23 @@
+### Get all employees
+GET http://localhost:8080/api/employees
+
+### Get available leave types for an employee (Ahmed)
+GET http://localhost:8080/api/leave-requests/available-types/1
+
+### Get available leave types for an employee, specific year
+GET http://localhost:8080/api/leave-requests/available-types/1?year=2026
+
+### Submit a leave request - Ahmed, Scheduled Annual Leave
+POST http://localhost:8080/api/leave-requests?employeeId=1&leaveTypeId=1&startDate=2026-09-01&endDate=2026-09-10
+
+### Submit a leave request - Salma, Maternity Leave
+POST http://localhost:8080/api/leave-requests?employeeId=2&leaveTypeId=3&startDate=2026-09-01&endDate=2026-09-10
+
+### Submit a leave request - Omar, Military Leave
+POST http://localhost:8080/api/leave-requests?employeeId=5&leaveTypeId=4&startDate=2026-09-01&endDate=2026-09-05
+
+### Test rejection - request more days than remaining
+POST http://localhost:8080/api/leave-requests?employeeId=1&leaveTypeId=2&startDate=2026-09-01&endDate=2026-09-10
+
+### Test rejection - wrong gender for leave type
+POST http://localhost:8080/api/leave-requests?employeeId=5&leaveTypeId=3&startDate=2026-09-01&endDate=2026-09-05
