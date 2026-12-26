@@ -2,6 +2,12 @@
 
 A Spring Boot REST API for managing employee leave requests across multiple companies, with automatic eligibility rules and working-day calculations that account for each company's own weekend schedule and holidays.
 
+![Java 21](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+
 ## What it does
 
 - Employees can request leave (Scheduled Annual, Casual, Maternity, or Military), and the system automatically shows/hides leave types based on their gender, marital status, and military status.
