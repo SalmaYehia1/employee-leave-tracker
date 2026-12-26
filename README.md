@@ -89,9 +89,10 @@ mysql -u root -p leave_management < seed/EmployeeSeed.sql
 mysql -u root -p leave_management < sql/functions_and_views.sql
 ```
 
-### 2. Configure datasource (optional)
+### 2. Configure the database password
 
-By default, `application.properties` connects to `localhost:3306` as `root` with a fallback password. To override the password without editing the file:
+`application.properties` connects to `localhost:3306` as `root` and reads the password from the
+`DB_PASSWORD` environment variable:
 
 ```bash
 export DB_PASSWORD=your_mysql_password
